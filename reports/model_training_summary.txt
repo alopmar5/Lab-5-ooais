@@ -1,0 +1,20 @@
+OOAIS Model Training Summary
+Input datasets:
+- C:\Users\logof\ooais-project\data\processed\model_features.csv
+- C:\Users\logof\ooais-project\data\processed\model_labels.csv
+
+Dataset statistics:
+Number of samples: 470
+Number of features: 7
+
+Model: DecisionTreeClassifier
+
+Train/Test split:
+Training samples: 376
+Test samples: 94
+
+Evaluation summary:
+Accuracy: 0.9894
+Confusion Matrix:
+[[80  0]
+ [ 1 13]]
